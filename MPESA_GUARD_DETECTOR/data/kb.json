@@ -1,0 +1,308 @@
+
+{
+    "systemName": "MPESA GUARD AI",
+    "version": "1.0",
+    "rules": [
+
+        {
+            "id": "R001",
+            "name": "Blocked Account Urgency",
+            "description": "Detects urgent messages claiming an account is blocked.",
+            "conditions": [
+                {
+                    "feature": "accountBlocked",
+                    "operator": "equals",
+                    "value": true
+                },
+                {
+                    "feature": "urgencyDetected",
+                    "operator": "equals",
+                    "value": true
+                }
+            ],
+            "classification": "SUSPICIOUS",
+            "certaintyFactor": 0.65
+        },
+
+        {
+            "id": "R002",
+            "name": "PIN or Password Theft",
+            "description": "Detects requests for confidential account credentials.",
+            "conditions": [
+                {
+                    "feature": "credentialRequest",
+                    "operator": "equals",
+                    "value": true
+                }
+            ],
+            "classification": "HIGH_RISK",
+            "certaintyFactor": 0.90
+        },
+
+        {
+            "id": "R003",
+            "name": "Suspicious Link with Urgency",
+            "description": "Detects suspicious links combined with pressure to act.",
+            "conditions": [
+                {
+                    "feature": "suspiciousLink",
+                    "operator": "equals",
+                    "value": true
+                },
+                {
+                    "feature": "urgencyDetected",
+                    "operator": "equals",
+                    "value": true
+                }
+            ],
+            "classification": "HIGH_RISK",
+            "certaintyFactor": 0.85
+        },
+
+        {
+            "id": "R004",
+            "name": "Fake Prize Payment",
+            "description": "Detects prize messages requiring payment.",
+            "conditions": [
+                {
+                    "feature": "prizeOffer",
+                    "operator": "equals",
+                    "value": true
+                },
+                {
+                    "feature": "paymentRequest",
+                    "operator": "equals",
+                    "value": true
+                }
+            ],
+            "classification": "SUSPICIOUS",
+            "certaintyFactor": 0.80
+        },
+
+        {
+            "id": "R005",
+            "name": "Reversal Credential Scam",
+            "description": "Detects transaction reversal messages requesting credentials.",
+            "conditions": [
+                {
+                    "feature": "reversalRequest",
+                    "operator": "equals",
+                    "value": true
+                },
+                {
+                    "feature": "credentialRequest",
+                    "operator": "equals",
+                    "value": true
+                }
+            ],
+            "classification": "HIGH_RISK",
+            "certaintyFactor": 0.95
+        },
+
+        {
+            "id": "R006",
+            "name": "Threatening Account Suspension",
+            "description": "Detects account threats combined with coercive language.",
+            "conditions": [
+                {
+                    "feature": "accountBlocked",
+                    "operator": "equals",
+                    "value": true
+                },
+                {
+                    "feature": "coercionDetected",
+                    "operator": "equals",
+                    "value": true
+                }
+            ],
+            "classification": "HIGH_RISK",
+            "certaintyFactor": 0.85
+        },
+
+        {
+            "id": "R007",
+            "name": "Prize Offer with Urgency",
+            "description": "Detects prize messages pressuring recipients to act.",
+            "conditions": [
+                {
+                    "feature": "prizeOffer",
+                    "operator": "equals",
+                    "value": true
+                },
+                {
+                    "feature": "urgencyDetected",
+                    "operator": "equals",
+                    "value": true
+                }
+            ],
+            "classification": "SUSPICIOUS",
+            "certaintyFactor": 0.70
+        },
+
+        {
+            "id": "R008",
+            "name": "Coercion with Credential Request",
+            "description": "Detects intimidation combined with requests for confidential credentials.",
+            "conditions": [
+                {
+                    "feature": "coercionDetected",
+                    "operator": "equals",
+                    "value": true
+                },
+                {
+                    "feature": "credentialRequest",
+                    "operator": "equals",
+                    "value": true
+                }
+            ],
+            "classification": "HIGH_RISK",
+            "certaintyFactor": 0.95
+        },
+
+        {
+            "id": "R009",
+            "name": "Payment Request with Urgency",
+            "description": "Detects urgent requests for unexpected payments.",
+            "conditions": [
+                {
+                    "feature": "paymentRequest",
+                    "operator": "equals",
+                    "value": true
+                },
+                {
+                    "feature": "urgencyDetected",
+                    "operator": "equals",
+                    "value": true
+                }
+            ],
+            "classification": "SUSPICIOUS",
+            "certaintyFactor": 0.75
+        },
+
+        {
+            "id": "R010",
+            "name": "Reversal with Coercion",
+            "description": "Detects reversal requests combined with threatening language.",
+            "conditions": [
+                {
+                    "feature": "reversalRequest",
+                    "operator": "equals",
+                    "value": true
+                },
+                {
+                    "feature": "coercionDetected",
+                    "operator": "equals",
+                    "value": true
+                }
+            ],
+            "classification": "HIGH_RISK",
+            "certaintyFactor": 0.85
+        },
+
+        {
+            "id": "R011",
+            "name": "Suspicious Link with Credentials",
+            "description": "Detects messages containing links and credential requests.",
+            "conditions": [
+                {
+                    "feature": "suspiciousLink",
+                    "operator": "equals",
+                    "value": true
+                },
+                {
+                    "feature": "credentialRequest",
+                    "operator": "equals",
+                    "value": true
+                }
+            ],
+            "classification": "HIGH_RISK",
+            "certaintyFactor": 0.95
+        },
+
+        {
+            "id": "R012",
+            "name": "Prize with Credential Request",
+            "description": "Detects prize messages requesting account credentials.",
+            "conditions": [
+                {
+                    "feature": "prizeOffer",
+                    "operator": "equals",
+                    "value": true
+                },
+                {
+                    "feature": "credentialRequest",
+                    "operator": "equals",
+                    "value": true
+                }
+            ],
+            "classification": "HIGH_RISK",
+            "certaintyFactor": 0.90
+        },
+
+        {
+            "id": "R013",
+            "name": "Payment with Account Threat",
+            "description": "Detects payment demands combined with account threats.",
+            "conditions": [
+                {
+                    "feature": "paymentRequest",
+                    "operator": "equals",
+                    "value": true
+                },
+                {
+                    "feature": "coercionDetected",
+                    "operator": "equals",
+                    "value": true
+                }
+            ],
+            "classification": "HIGH_RISK",
+            "certaintyFactor": 0.90
+        },
+
+        {
+            "id": "R014",
+            "name": "Suspicious Callback and Urgency",
+            "description": "Detects urgent messages asking recipients to call a number.",
+            "conditions": [
+                {
+                    "feature": "callbackRequest",
+                    "operator": "equals",
+                    "value": true
+                },
+                {
+                    "feature": "urgencyDetected",
+                    "operator": "equals",
+                    "value": true
+                }
+            ],
+            "classification": "SUSPICIOUS",
+            "certaintyFactor": 0.65
+        },
+
+        {
+            "id": "R015",
+            "name": "Multiple Fraud Indicators",
+            "description": "Detects messages combining prize, payment and urgency indicators.",
+            "conditions": [
+                {
+                    "feature": "prizeOffer",
+                    "operator": "equals",
+                    "value": true
+                },
+                {
+                    "feature": "paymentRequest",
+                    "operator": "equals",
+                    "value": true
+                },
+                {
+                    "feature": "urgencyDetected",
+                    "operator": "equals",
+                    "value": true
+                }
+            ],
+            "classification": "HIGH_RISK",
+            "certaintyFactor": 0.90
+        }
+
+    ]
+}

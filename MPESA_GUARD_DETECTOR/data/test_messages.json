@@ -1,0 +1,75 @@
+
+{
+    "testMessages": [
+        {
+            "id": "T001",
+            "category": "PHISHING",
+            "sender": "0712345678",
+            "message": "Your M-Pesa account has been blocked! Call this number immediately to restore your account.",
+            "expectedClassification": "SUSPICIOUS"
+        },
+        {
+            "id": "T002",
+            "category": "PHISHING",
+            "sender": "UNKNOWN",
+            "message": "Your M-Pesa PIN is required immediately to reverse this transaction.",
+            "expectedClassification": "HIGH_RISK"
+        },
+        {
+            "id": "T003",
+            "category": "PHISHING",
+            "sender": "PROMOTION",
+            "message": "Congratulations! You have won a free cash prize. Pay a processing fee to claim your reward immediately.",
+            "expectedClassification": "HIGH_RISK"
+        },
+        {
+            "id": "T004",
+            "category": "PHISHING",
+            "sender": "UNKNOWN",
+            "message": "Your account has been blocked. Click here http://fake-mpesa.example to verify your account immediately.",
+            "expectedClassification": "HIGH_RISK"
+        },
+        {
+            "id": "T005",
+            "category": "PHISHING",
+            "sender": "UNKNOWN",
+            "message": "You sent money by mistake. Call this number immediately and share your PIN to reverse the transaction.",
+            "expectedClassification": "HIGH_RISK"
+        },
+        {
+            "id": "T006",
+            "category": "LEGITIMATE",
+            "sender": "MPESA",
+            "message": "Your transaction has been completed successfully. Thank you for using M-Pesa.",
+            "expectedClassification": "NEEDS_REVIEW"
+        },
+        {
+            "id": "T007",
+            "category": "LEGITIMATE",
+            "sender": "MPESA",
+            "message": "You have received money. Your new M-Pesa balance is available in your account.",
+            "expectedClassification": "NEEDS_REVIEW"
+        },
+        {
+            "id": "T008",
+            "category": "LEGITIMATE",
+            "sender": "MPESA",
+            "message": "Your withdrawal was successful. Thank you for using M-Pesa.",
+            "expectedClassification": "NEEDS_REVIEW"
+        },
+        {
+            "id": "T009",
+            "category": "PHISHING",
+            "sender": "UNKNOWN",
+            "message": "Final warning! Your account will be closed. Send your PIN immediately.",
+            "expectedClassification": "HIGH_RISK"
+        },
+        {
+            "id": "T010",
+            "category": "PHISHING",
+            "sender": "UNKNOWN",
+            "message": "Congratulations, you are the lucky winner. Pay an activation fee to claim your prize.",
+            "expectedClassification": "SUSPICIOUS"
+        }
+    ]
+}

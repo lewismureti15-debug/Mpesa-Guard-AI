@@ -1,0 +1,100 @@
+
+{
+    "urgencyDetected": [
+        "immediately",
+        "urgent",
+        "act now",
+        "within 24 hours",
+        "account will be blocked",
+        "account has been blocked",
+        "final warning",
+        "limited time",
+        "respond now"
+    ],
+
+"credentialRequest": [
+    "send your pin",
+    "share your pin",
+    "enter your pin",
+    "mpesa pin",
+    "m-pesa pin",
+    "pin is required",
+    "pin required",
+    "your pin is required",
+    "account password",
+    "share your password",
+    "verification code",
+    "one time password",
+    "otp",
+    "security code"
+],
+    "accountBlocked": [
+        "account blocked",
+        "account has been blocked",
+        "account suspended",
+        "account restricted",
+        "suspended account",
+        "restore your account",
+        "reactivate your account"
+    ],
+
+    "coercionDetected": [
+        "you will lose your money",
+        "your account will be closed",
+        "failure to respond",
+        "legal action",
+        "immediate suspension",
+        "you will be arrested",
+        "do not ignore"
+    ],
+
+    "prizeOffer": [
+        "you have won",
+        "congratulations",
+        "claim your prize",
+        "free reward",
+        "cash prize",
+        "winner",
+        "promotional reward",
+        "you are the lucky winner"
+    ],
+
+    "paymentRequest": [
+        "processing fee",
+        "pay a fee",
+        "send money",
+        "pay now",
+        "claiming fee",
+        "activation fee",
+        "registration fee",
+        "deposit money"
+    ],
+
+    "reversalRequest": [
+        "reverse this transaction",
+        "reverse the transaction",
+        "transaction reversal",
+        "wrong transaction",
+        "sent money by mistake",
+        "refund your money",
+        "reverse payment"
+    ],
+
+    "suspiciousLink": [
+        "bit.ly",
+        "tinyurl",
+        "verify your account",
+        "click here",
+        "http://",
+        "https://",
+        "www."
+    ],
+
+    "callbackRequest": [
+        "call this number",
+        "contact this number",
+        "call me immediately",
+        "call customer care",
+        "contact support"
+    ]
+}
